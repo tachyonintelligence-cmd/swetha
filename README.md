@@ -1,2 +1,5 @@
-# swetha
-Digital visiting card — Swetha [cb:a15ee970-e393-4e90-ac53-08949572feb8]
+# Swetha — Digital Visiting Card
+
+Live site: https://tachyonintelligence-cmd.github.io/swetha/
+
+Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
